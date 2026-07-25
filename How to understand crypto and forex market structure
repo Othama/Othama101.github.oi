@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Othama | Personal Website</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f0f2f5;
+            color: #333;
+            text-align: center;
+            padding: 50px 20px;
+            margin: 0;
+        }
+        .container {
+            background: white;
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+            display: inline-block;
+            max-width: 550px;
+            text-align: left;
+        }
+        h1 {
+            color: #1a73e8;
+            margin-top: 0;
+            font-size: 28px;
+        }
+        p {
+            font-size: 16px;
+            line-height: 1.6;
+            color: #5f6368;
+        }
+        .highlight {
+            font-weight: bold;
+            color: #1a73e8;
+        }
+        .btn {
+            display: inline-block;
+            margin-top: 25px;
+            padding: 12px 24px;
+            background-color: #1a73e8;
+            color: white;
+            text-decoration: none;
+            border-radius: 6px;
+            font-weight: bold;
+            transition: background 0.3s;
+            text-align: center;
+        }
+        .btn:hover {
+            background-color: #1557b0;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>Welcome to Othama's Space! 👋</h1>
+        <p>Hi, my name is <span class="highlight">Othama</span>. Welcome to my personal space on the internet!</p>
+        <p>I am currently exploring the world of <span class="highlight">Cybersecurity</span> and practicing how to build secure, responsive websites using GitHub Pages.</p>
+        <p>This is just the beginning of my journey, and I will be sharing my upcoming security projects, scripts, and updates right here.</p>
+        
+        <a href="https://github.com" class="btn" target="_blank">View Othama's GitHub Profile</a>
+    </div>
+
+</body>
+</html>
